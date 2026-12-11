@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Placeholder name; replica-brand chooses the real one. All copy below is written fresh. -->
+    <string name="app_name">Launcher Clone</string>
+    <string name="search_hint">Search</string>
+    <string name="apps_empty_category">Nothing here yet</string>
+    <string name="apps_loading">Loading your apps</string>
+    <string name="apps_open_page">Open all apps</string>
+    <string name="apps_back_home">Back to home</string>
+    <string name="cd_app_icon">%1$s</string>
+    <string name="cd_category_tab">%1$s, tab %2$d of %3$d</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher icon only (own placeholder art). Mirrors the accent token; replica-brand replaces both. -->
+    <color name="ic_launcher_background">#6FB7A8</color>
+    <color name="ic_launcher_shape">#08201B</color>
+</resources>
